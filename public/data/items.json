@@ -2943,5 +2943,52 @@
     "description": "Requires attunement by a warlock. While holding this rod, you gain a +1 bonus to spell attack rolls and to the saving throw DCs of your Warlock spells. In addition, you can regain one spell slot as a Magic action while holding the rod. You can't use this property again until you finish a Long Rest.",
     "rarity": "uncommon",
     "weight": 2
+  },
+  {
+    "id": "tjS6QH",
+    "name": "+1 Longbow",
+    "category": "Weapon",
+    "icon": "https://5e.tools/img/items/XPHB/Longbow.webp",
+    "description": "1d8+1 Piercing. Properties: Ammunition (Range 150/600; Arrow), Heavy, Two-Handed. Mastery: Slow. You have a +1 bonus to attack and damage rolls made with this magic weapon. (Martial Ranged Weapon)",
+    "rarity": "uncommon",
+    "weight": 2
+  },
+  {
+    "id": "nHGkxP",
+    "name": "Scroll of Protection from Evil and Good",
+    "category": "Adventuring Gear - Spell Scrolls",
+    "icon": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/tied-scroll.svg",
+    "description": "A single cast of Protection from Evil and Good",
+    "rarity": "common"
+  },
+  {
+    "id": "bTWbHP",
+    "name": "Strange Coin",
+    "category": "Other",
+    "icon": "https://images.owlbear.rodeo/f50dd18d-41a0-4eb0-9f7c-aa07e43a1f94/items/dd4981a8-e689-4b39-a869-ae084941072a.webp",
+    "description": "A strange coin with a triceratops on it."
+  },
+  {
+    "id": "dXCIGS",
+    "name": "Mithral Half Plate Armor",
+    "category": "Armor",
+    "icon": "https://5e.tools/img/items/XPHB/Half%20Plate%20Armor.webp",
+    "description": "AC 15 + Dex modifier (max 2). Mithral is a light, flexible metal. Unlike ordinary half plate, this armor doesn't impose Disadvantage on Dexterity (Stealth) checks. (Medium Armor)",
+    "rarity": "uncommon"
+  },
+  {
+    "id": "SeDqmb",
+    "name": "Wildroot",
+    "category": "Consumable",
+    "icon": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/root-tip.svg",
+    "description": "Introducing the juice of a wildroot into a poisoned creature's bloodstream (for example, by rubbing it on an open wound) rids the creature of the Poisoned condition. Once used in this way, a wildroot loses this property."
+  },
+  {
+    "id": "NEkmuK",
+    "name": "Puzzle Cube (Shagambi)",
+    "category": "Wondrous Item",
+    "icon": "https://images.owlbear.rodeo/f50dd18d-41a0-4eb0-9f7c-aa07e43a1f94/items/fe7efb6e-d67c-45df-b716-f8b3940ae623.webp",
+    "description": "A heavy cube of dark, finely worked stone, recovered from Shagambi's shrine in Omu. Its faces are carved with a jaguar with six serpents rising from its shoulders, and with warriors training with spear and sword under its watch. The carving is crisp and unworn, as if it was cut yesterday.",
+    "weight": 0.5
   }
 ]
