@@ -2990,5 +2990,61 @@
     "icon": "https://images.owlbear.rodeo/f50dd18d-41a0-4eb0-9f7c-aa07e43a1f94/items/fe7efb6e-d67c-45df-b716-f8b3940ae623.webp",
     "description": "A heavy cube of dark, finely worked stone, recovered from Shagambi's shrine in Omu. Its faces are carved with a jaguar with six serpents rising from its shoulders. The carving is crisp and unworn, as if it was cut yesterday.",
     "weight": 0.5
+  },
+  {
+    "id": "GLKSJn",
+    "name": "Crystal vase",
+    "category": "Other",
+    "icon": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/porcelain-vase.svg",
+    "description": "Crystal vase etched with rain falling from stylized clouds.  Estimated value 25gp."
+  },
+  {
+    "id": "kbBCVN",
+    "name": "Clay Jar",
+    "category": "Other",
+    "icon": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/painted-pottery.svg",
+    "description": "Red-and-black clay jar painted with a procession of feathered priests, lid intact.  Estimated value 25gp"
+  },
+  {
+    "id": "jg7YLb",
+    "name": "Copper chalice",
+    "category": "Other",
+    "icon": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/jeweled-chalice.svg",
+    "description": "Copper chalice with silver filigree.  Estimated value 25gp"
+  },
+  {
+    "id": "6i0zFZ",
+    "name": "Silver ewer",
+    "category": "Other",
+    "icon": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/jug.svg",
+    "description": "Silver ewer.  Estimated value 25gp"
+  },
+  {
+    "id": "F398tu",
+    "name": "Mosaic of a sunburst",
+    "category": "Other",
+    "icon": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/sun.svg",
+    "description": "Palm-sized turquoise-and-shell mosaic of a sunburst.  Estimated value 25gp."
+  },
+  {
+    "id": "nRCuge",
+    "name": "Puzzle Cube (I'jin)",
+    "category": "Wondrous Item",
+    "icon": "https://images.owlbear.rodeo/f50dd18d-41a0-4eb0-9f7c-aa07e43a1f94/items/49ab4403-e7c2-47db-8a20-3caebbfd7dad.webp",
+    "description": "A heavy cube of dark, finely worked stone, recovered from I'jin's shrine in Omu. Its faces are carved with a horned rabbit in mid-leap, its single spiral horn lowered to charge. The carving is crisp and unworn, as if it was cut yesterday."
+  },
+  {
+    "id": "7vBWFW",
+    "name": "Puzzle Cube (Wongo)",
+    "category": "Wondrous Item",
+    "icon": "https://images.owlbear.rodeo/f50dd18d-41a0-4eb0-9f7c-aa07e43a1f94/items/504fb956-7712-410d-80d1-e5a64ffa7c29.webp",
+    "description": "A heavy cube of dark, finely worked stone, recovered from Wongo's shrine in Omu. Its faces are carved with a grinning, evil-looking monkey hanging by its tail, claws spread. The carving is crisp and unworn, as if it was cut yesterday."
+  },
+  {
+    "id": "xO8bYn",
+    "name": "Puzzle Cube (Papazotl)",
+    "category": "Wondrous Item",
+    "icon": "https://images.owlbear.rodeo/f50dd18d-41a0-4eb0-9f7c-aa07e43a1f94/items/6fdeee17-8e71-488d-b262-307a3173d1ac.webp",
+    "description": "A heavy cube of dark, finely worked stone, recovered from Papazotl's shrine in Omu. Its faces are carved with a long-legged wading bird in mid-stride, its neck crooked and its needle-like beak held level. The carving is crisp and unworn, as if it was cut yesterday."
   }
 ]
